@@ -110,13 +110,13 @@ def import_typesense_collection_bulk(
 
 
 collection_schema = None
-with open("schemas/movies.json", "r", encoding="utf-8") as schema_file:
+with open("schemas/movies.json", encoding="utf-8") as schema_file:
     collection_schema = json.load(schema_file)
 
 
 data_filename = "dataset/movies.json"
 documents = []
-with open(data_filename, "r", encoding="utf-8") as f:
+with open(data_filename, encoding="utf-8") as f:
     data = json.load(f)
     documents = transform_json_data(data)
 collection_name = "movies"
