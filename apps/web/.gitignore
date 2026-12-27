@@ -1,3 +1,4 @@
 .output/
 !public/index.html
 !public/*-LICENSE.txt
+!public/brands/*.png
